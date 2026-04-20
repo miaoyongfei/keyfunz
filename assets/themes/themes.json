@@ -1,0 +1,317 @@
+{
+  "description": "Keyfunz 多主题配置文件 - 每套主题包含配色、背景图、头像、游戏素材、UI风格",
+  "themes": [
+    {
+      "id": "default",
+      "name": "趣味学习",
+      "nameEn": "Fun Learning",
+      "description": "明亮可爱的卡通风格，适合儿童和初学者",
+      "colors": {
+        "primary": "#4A90D9",
+        "primaryDark": "#2E5A8B",
+        "secondary": "#FF8C42",
+        "accent": "#4CAF50",
+        "background": "#FFF8F0",
+        "surface": "#FFFFFF",
+        "textPrimary": "#333333",
+        "textSecondary": "#666666",
+        "error": "#E53935",
+        "success": "#43C6A5",
+        "warning": "#FFC107",
+        "gameHP": "#DC3545"
+      },
+      "avatars": {
+        "style": "cute_cartoon",
+        "count": 10,
+        "names": ["小白兔", "小熊", "小猫", "小狗", "熊猫", "小狐狸", "小猫头鹰", "小灰兔", "小狮子", "小企鹅"]
+      },
+      "backgrounds": {
+        "splash": "assets/images/backgrounds/default/splash.png",
+        "login": "assets/images/backgrounds/default/login.png",
+        "register": "assets/images/backgrounds/default/register.png",
+        "home": "assets/images/backgrounds/default/home.png",
+        "typing": "assets/images/backgrounds/default/typing.png",
+        "game_frog": "assets/images/backgrounds/default/game_frog.png",
+        "game_shooting": "assets/images/backgrounds/default/game_shooting.png",
+        "stats": "assets/images/backgrounds/default/stats.png"
+      },
+      "game": {
+        "frog": {
+          "character": "assets/images/game/default/frog.png",
+          "lilyPad": "assets/images/game/default/lily_pad.png",
+          "river": "assets/images/game/default/river.png"
+        },
+        "shooting": {
+          "target": "assets/images/game/default/target.png",
+          "crosshair": "assets/images/game/default/crosshair.png",
+          "background": "assets/images/game/default/shooting_range.png"
+        }
+      },
+      "ui": {
+        "buttonRadius": 12,
+        "cardRadius": 16,
+        "fontFamily": "Poppins"
+      }
+    },
+    {
+      "id": "nba",
+      "name": "NBA 篮球",
+      "nameEn": "NBA Basketball",
+      "description": "NBA篮球风格，球场、运动、激情",
+      "colors": {
+        "primary": "#C9082A",
+        "primaryDark": "#8B0000",
+        "secondary": "#1D429F",
+        "accent": "#FDB927",
+        "background": "#1A1A2E",
+        "surface": "#16213E",
+        "textPrimary": "#FFFFFF",
+        "textSecondary": "#B0B0B0",
+        "error": "#FF4444",
+        "success": "#00C853",
+        "warning": "#FFB300",
+        "gameHP": "#FF1744"
+      },
+      "avatars": {
+        "style": "basketball_player",
+        "count": 10,
+        "names": ["詹姆斯", "库里", "杜兰特", "字母哥", "东契奇", "约基奇", "恩比德", "布克", "塔图姆", "莫兰特"]
+      },
+      "backgrounds": {
+        "splash": "assets/images/backgrounds/nba/splash.png",
+        "login": "assets/images/backgrounds/nba/login.png",
+        "register": "assets/images/backgrounds/nba/register.png",
+        "home": "assets/images/backgrounds/nba/home.png",
+        "typing": "assets/images/backgrounds/nba/typing.png",
+        "game_frog": "assets/images/backgrounds/nba/game_frog.png",
+        "game_shooting": "assets/images/backgrounds/nba/game_shooting.png",
+        "stats": "assets/images/backgrounds/nba/stats.png"
+      },
+      "game": {
+        "frog": {
+          "character": "assets/images/game/nba/basketball.png",
+          "lilyPad": "assets/images/game/nba/court.png",
+          "river": "assets/images/game/nba/court_floor.png"
+        },
+        "shooting": {
+          "target": "assets/images/game/nba/hoop.png",
+          "crosshair": "assets/images/game/nba/crosshair.png",
+          "background": "assets/images/game/nba/shooting_range.png"
+        }
+      },
+      "ui": {
+        "buttonRadius": 8,
+        "cardRadius": 8,
+        "fontFamily": "Roboto"
+      }
+    },
+    {
+      "id": "music_star",
+      "name": "音乐明星",
+      "nameEn": "Music Star",
+      "description": "音乐明星风格，舞台、灯光、节奏",
+      "colors": {
+        "primary": "#9C27B0",
+        "primaryDark": "#6A1B9A",
+        "secondary": "#E91E63",
+        "accent": "#FF5722",
+        "background": "#1A0A2E",
+        "surface": "#2D1B4E",
+        "textPrimary": "#FFFFFF",
+        "textSecondary": "#E0E0E0",
+        "error": "#FF1744",
+        "success": "#00E676",
+        "warning": "#FFEA00",
+        "gameHP": "#FF1744"
+      },
+      "avatars": {
+        "style": "musician",
+        "count": 10,
+        "names": ["摇滚歌手", "流行偶像", "钢琴王子", "吉他手", "鼓手", "DJ", "说唱歌手", "民谣歌手", "电子音乐人", "弦乐演奏家"]
+      },
+      "backgrounds": {
+        "splash": "assets/images/backgrounds/music_star/splash.png",
+        "login": "assets/images/backgrounds/music_star/login.png",
+        "register": "assets/images/backgrounds/music_star/register.png",
+        "home": "assets/images/backgrounds/music_star/home.png",
+        "typing": "assets/images/backgrounds/music_star/typing.png",
+        "game_frog": "assets/images/backgrounds/music_star/game_frog.png",
+        "game_shooting": "assets/images/backgrounds/music_star/game_shooting.png",
+        "stats": "assets/images/backgrounds/music_star/stats.png"
+      },
+      "game": {
+        "frog": {
+          "character": "assets/images/game/music_star/microphone.png",
+          "lilyPad": "assets/images/game/music_star/note.png",
+          "river": "assets/images/game/music_star/sound_wave.png"
+        },
+        "shooting": {
+          "target": "assets/images/game/music_star/note.png",
+          "crosshair": "assets/images/game/music_star/crosshair.png",
+          "background": "assets/images/game/music_star/stage.png"
+        }
+      },
+      "ui": {
+        "buttonRadius": 20,
+        "cardRadius": 16,
+        "fontFamily": "Montserrat"
+      }
+    },
+    {
+      "id": "movie_star",
+      "name": "电影明星",
+      "nameEn": "Movie Star",
+      "description": "好莱坞电影风格，银幕、光影、经典",
+      "colors": {
+        "primary": "#FFD700",
+        "primaryDark": "#B8860B",
+        "secondary": "#2C3E50",
+        "accent": "#E74C3C",
+        "background": "#0D0D0D",
+        "surface": "#1A1A1A",
+        "textPrimary": "#FFFFFF",
+        "textSecondary": "#C0C0C0",
+        "error": "#FF3D00",
+        "success": "#00E676",
+        "warning": "#FFAB00",
+        "gameHP": "#FF1744"
+      },
+      "avatars": {
+        "style": "movie_character",
+        "count": 10,
+        "names": ["超级英雄", "科幻战士", "魔法学徒", "武侠剑客", "特工007", "印第安纳琼斯", "黑寡妇", "美国队长", "蜘蛛侠", "钢铁侠"]
+      },
+      "backgrounds": {
+        "splash": "assets/images/backgrounds/movie_star/splash.png",
+        "login": "assets/images/backgrounds/movie_star/login.png",
+        "register": "assets/images/backgrounds/movie_star/register.png",
+        "home": "assets/images/backgrounds/movie_star/home.png",
+        "typing": "assets/images/backgrounds/movie_star/typing.png",
+        "game_frog": "assets/images/backgrounds/movie_star/game_frog.png",
+        "game_shooting": "assets/images/backgrounds/movie_star/game_shooting.png",
+        "stats": "assets/images/backgrounds/movie_star/stats.png"
+      },
+      "game": {
+        "frog": {
+          "character": "assets/images/game/movie_star/clapperboard.png",
+          "lilyPad": "assets/images/game/movie_star/film_strip.png",
+          "river": "assets/images/game/movie_star/red_carpet.png"
+        },
+        "shooting": {
+          "target": "assets/images/game/movie_star/star.png",
+          "crosshair": "assets/images/game/movie_star/crosshair.png",
+          "background": "assets/images/game/movie_star/cinema.png"
+        }
+      },
+      "ui": {
+        "buttonRadius": 4,
+        "cardRadius": 4,
+        "fontFamily": "BebasNeue"
+      }
+    },
+    {
+      "id": "ancient_china",
+      "name": "古代人物",
+      "nameEn": "Ancient China",
+      "description": "中国古代人物风格，水墨、诗词、山水",
+      "colors": {
+        "primary": "#8B4513",
+        "primaryDark": "#5D2E0C",
+        "secondary": "#2F4F4F",
+        "accent": "#D4AF37",
+        "background": "#F5F5DC",
+        "surface": "#FAF0E6",
+        "textPrimary": "#2F2F2F",
+        "textSecondary": "#5A5A5A",
+        "error": "#8B0000",
+        "success": "#228B22",
+        "warning": "#DAA520",
+        "gameHP": "#B22222"
+      },
+      "avatars": {
+        "style": "ancient_warrior",
+        "count": 10,
+        "names": ["李白", "杜甫", "苏轼", "岳飞", "诸葛亮", "花木兰", "哪吒", "姜子牙", "孙悟空", "貂蝉"]
+      },
+      "backgrounds": {
+        "splash": "assets/images/backgrounds/ancient_china/splash.png",
+        "login": "assets/images/backgrounds/ancient_china/login.png",
+        "register": "assets/images/backgrounds/ancient_china/register.png",
+        "home": "assets/images/backgrounds/ancient_china/home.png",
+        "typing": "assets/images/backgrounds/ancient_china/typing.png",
+        "game_frog": "assets/images/backgrounds/ancient_china/game_frog.png",
+        "game_shooting": "assets/images/backgrounds/ancient_china/game_shooting.png",
+        "stats": "assets/images/backgrounds/ancient_china/stats.png"
+      },
+      "game": {
+        "frog": {
+          "character": "assets/images/game/ancient_china/crane.png",
+          "lilyPad": "assets/images/game/ancient_china/lotus.png",
+          "river": "assets/images/game/ancient_china/ink_river.png"
+        },
+        "shooting": {
+          "target": "assets/images/game/ancient_china/target.png",
+          "crosshair": "assets/images/game/ancient_china/bow.png",
+          "background": "assets/images/game/ancient_china/mountains.png"
+        }
+      },
+      "ui": {
+        "buttonRadius": 0,
+        "cardRadius": 0,
+        "fontFamily": "MaShanZheng"
+      }
+    },
+    {
+      "id": "peppa_pig",
+      "name": "小猪佩奇",
+      "nameEn": "Peppa Pig",
+      "description": "小猪佩奇风格，粉色、可爱、童趣",
+      "colors": {
+        "primary": "#FF69B4",
+        "primaryDark": "#FF1493",
+        "secondary": "#87CEEB",
+        "accent": "#98FB98",
+        "background": "#FFF0F5",
+        "surface": "#FFFFFF",
+        "textPrimary": "#4A4A4A",
+        "textSecondary": "#7A7A7A",
+        "error": "#FF6B6B",
+        "success": "#4CAF50",
+        "warning": "#FFB347",
+        "gameHP": "#FF6B6B"
+      },
+      "avatars": {
+        "style": "peppa_family",
+        "count": 10,
+        "names": ["佩奇", "乔治", "猪爸爸", "猪妈妈", "猪爷爷", "猪奶奶", "苏西羊", "丹妮羊", "理查德", "罗西"]
+      },
+      "backgrounds": {
+        "splash": "assets/images/backgrounds/peppa_pig/splash.png",
+        "login": "assets/images/backgrounds/peppa_pig/login.png",
+        "register": "assets/images/backgrounds/peppa_pig/register.png",
+        "home": "assets/images/backgrounds/peppa_pig/home.png",
+        "typing": "assets/images/backgrounds/peppa_pig/typing.png",
+        "game_frog": "assets/images/backgrounds/peppa_pig/game_frog.png",
+        "game_shooting": "assets/images/backgrounds/peppa_pig/game_shooting.png",
+        "stats": "assets/images/backgrounds/peppa_pig/stats.png"
+      },
+      "game": {
+        "frog": {
+          "character": "assets/images/game/peppa_pig/george.png",
+          "lilyPad": "assets/images/game/peppa_pig/muddy_puddle.png",
+          "river": "assets/images/game/peppa_pig/muddy_puddle.png"
+        },
+        "shooting": {
+          "target": "assets/images/game/peppa_pig/balloon.png",
+          "crosshair": "assets/images/game/peppa_pig/crosshair.png",
+          "background": "assets/images/game/peppa_pig/peppa_world.png"
+        }
+      },
+      "ui": {
+        "buttonRadius": 20,
+        "cardRadius": 24,
+        "fontFamily": "ComicSans"
+      }
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "description": "积分体系配置 - 关卡积分、徽章积分规则",
+  "version": "1.0",
+
+  "levelPoints": {
+    "description": "关卡通过基础积分（首次通关获得，通关后重复挑战不获得积分）",
+    "modules": {
+      "beginner": {
+        "name": "入门",
+        "basePoints": 50,
+        "levelMultiplier": 1.0
+      },
+      "english_word": {
+        "name": "英语单词",
+        "basePoints": 100,
+        "gradeMultiplier": 1.2,
+        "description": "按年级递增，三年级100，六年级150，初三200"
+      },
+      "pinyin": {
+        "name": "拼音",
+        "basePoints": 80,
+        "levelMultiplier": 1.1
+      },
+      "essay": {
+        "name": "英语美文",
+        "basePoints": 200,
+        "levelMultiplier": 1.2
+      },
+      "poetry": {
+        "name": "古诗词",
+        "basePoints": 150,
+        "levelMultiplier": 1.3,
+        "description": "字数越多积分越高"
+      },
+      "frog_game": {
+        "name": "青蛙过河",
+        "basePoints": 100,
+        "difficultyMultiplier": {
+          "easy": 1.0,
+          "hard": 1.5,
+          "hell": 2.0
+        }
+      },
+      "shooting_game": {
+        "name": "射击游戏",
+        "basePoints": 100,
+        "difficultyMultiplier": {
+          "easy": 1.0,
+          "hard": 1.5,
+          "hell": 2.0
+        }
+      }
+    }
+  },
+
+  "bonusPoints": {
+    "perfectClear": 50,
+    "perfectAccuracy": 30,
+    "speedBonus": 20,
+    "firstTryClear": 100,
+    "dailyFirstClear": 20
+  },
+
+  "achievementBonus": {
+    "threeStars": 100,
+    "fiveStars": 300,
+    "tenLevels": 500,
+    "allLevelsComplete": 1000
+  },
+
+  "badges": {
+    "default": {
+      "name": "趣味学习徽章",
+      "description": "趣味学习主题专属徽章",
+      "badgeList": [
+        {"id": "default_1", "name": "小学徒", "description": "完成入门模块第1关", "points": 0, "unlockCondition": "complete_level_1"},
+        {"id": "default_2", "name": "键盘新手", "description": "完成入门模块全部关卡", "points": 0, "unlockCondition": "complete_all_beginner"},
+        {"id": "default_3", "name": "拼音达人", "description": "完成拼音模块全部关卡", "points": 0, "unlockCondition": "complete_all_pinyin"},
+        {"id": "default_4", "name": "诗词爱好者", "description": "完成古诗词模块全部关卡", "points": 0, "unlockCondition": "complete_all_poetry"},
+        {"id": "default_5", "name": "英语小天才", "description": "完成英语单词模块全部关卡", "points": 0, "unlockCondition": "complete_all_english"},
+        {"id": "default_6", "name": "全能学霸", "description": "完成所有打字模块全部关卡", "points": 0, "unlockCondition": "all_modules_complete"}
+      ]
+    },
+    "nba": {
+      "name": "NBA篮球徽章",
+      "description": "NBA主题专属徽章",
+      "badgeList": [
+        {"id": "nba_1", "name": "饮水机管理员", "description": "获得10积分", "points": 0, "unlockCondition": "points_10"},
+        {"id": "nba_2", "name": "发展联盟球员", "description": "获得100积分", "points": 0, "unlockCondition": "points_100"},
+        {"id": "nba_3", "name": "替补席新星", "description": "获得500积分", "points": 500, "unlockCondition": "points_500"},
+        {"id": "nba_4", "name": "首发阵容", "description": "获得1000积分", "points": 1000, "unlockCondition": "points_1000"},
+        {"id": "nba_5", "name": "全明星", "description": "获得3000积分", "points": 3000, "unlockCondition": "points_3000"},
+        {"id": "nba_6", "name": "名人堂候选", "description": "获得5000积分", "points": 5000, "unlockCondition": "points_5000"},
+        {"id": "nba_7", "name": "名人堂球员", "description": "获得10000积分", "points": 10000, "unlockCondition": "points_10000"},
+        {"id": "nba_8", "name": "传奇球星", "description": "获得20000积分", "points": 20000, "unlockCondition": "points_20000"}
+      ]
+    },
+    "music_star": {
+      "name": "音乐明星徽章",
+      "description": "音乐主题专属徽章",
+      "badgeList": [
+        {"id": "music_1", "name": "街头艺人", "description": "获得10积分", "points": 0, "unlockCondition": "points_10"},
+        {"id": "music_2", "name": "酒吧驻唱", "description": "获得100积分", "points": 100, "unlockCondition": "points_100"},
+        {"id": "music_3", "name": "网络红人", "description": "获得500积分", "points": 500, "unlockCondition": "points_500"},
+        {"id": "music_4", "name": "选秀选手", "description": "获得1000积分", "points": 1000, "unlockCondition": "points_1000"},
+        {"id": "music_5", "name": "唱片歌手", "description": "获得3000积分", "points": 3000, "unlockCondition": "points_3000"},
+        {"id": "music_6", "name": "演唱会巨星", "description": "获得5000积分", "points": 5000, "unlockCondition": "points_5000"},
+        {"id": "music_7", "name": "格莱美得主", "description": "获得10000积分", "points": 10000, "unlockCondition": "points_10000"},
+        {"id": "music_8", "name": "音乐传奇", "description": "获得20000积分", "points": 20000, "unlockCondition": "points_20000"}
+      ]
+    },
+    "movie_star": {
+      "name": "电影明星徽章",
+      "description": "电影主题专属徽章",
+      "badgeList": [
+        {"id": "movie_1", "name": "群演", "description": "获得10积分", "points": 0, "unlockCondition": "points_10"},
+        {"id": "movie_2", "name": "配角演员", "description": "获得100积分", "points": 100, "unlockCondition": "points_100"},
+        {"id": "movie_3", "name": "二线明星", "description": "获得500积分", "points": 500, "unlockCondition": "points_500"},
+        {"id": "movie_4", "name": "一线明星", "description": "获得1000积分", "points": 1000, "unlockCondition": "points_1000"},
+        {"id": "movie_5", "name": "票房保障", "description": "获得3000积分", "points": 3000, "unlockCondition": "points_3000"},
+        {"id": "movie_6", "name": "奥斯卡候选人", "description": "获得5000积分", "points": 5000, "unlockCondition": "points_5000"},
+        {"id": "movie_7", "name": "奥斯卡影帝/影后", "description": "获得10000积分", "points": 10000, "unlockCondition": "points_10000"},
+        {"id": "movie_8", "name": "电影史传奇", "description": "获得20000积分", "points": 20000, "unlockCondition": "points_20000"}
+      ]
+    },
+    "ancient_china": {
+      "name": "古代人物徽章",
+      "description": "古代人物主题专属徽章",
+      "badgeList": [
+        {"id": "ancient_1", "name": "书院学童", "description": "获得10积分", "points": 0, "unlockCondition": "points_10"},
+        {"id": "ancient_2", "name": "秀才", "description": "获得100积分", "points": 100, "unlockCondition": "points_100"},
+        {"id": "ancient_3", "name": "举人", "description": "获得500积分", "points": 500, "unlockCondition": "points_500"},
+        {"id": "ancient_4", "name": "进士", "description": "获得1000积分", "points": 1000, "unlockCondition": "points_1000"},
+        {"id": "ancient_5", "name": "翰林学士", "description": "获得3000积分", "points": 3000, "unlockCondition": "points_3000"},
+        {"id": "ancient_6", "name": "尚书大人", "description": "获得5000积分", "points": 5000, "unlockCondition": "points_5000"},
+        {"id": "ancient_7", "name": "封疆大吏", "description": "获得10000积分", "points": 10000, "unlockCondition": "points_10000"},
+        {"id": "ancient_8", "name": "千古一帝", "description": "获得20000积分", "points": 20000, "unlockCondition": "points_20000"}
+      ]
+    },
+    "peppa_pig": {
+      "name": "小猪佩奇徽章",
+      "description": "小猪佩奇主题专属徽章",
+      "badgeList": [
+        {"id": "peppa_1", "name": "泥坑新手", "description": "获得10积分", "points": 0, "unlockCondition": "points_10"},
+        {"id": "peppa_2", "name": "跳泥高手", "description": "获得100积分", "points": 100, "unlockCondition": "points_100"},
+        {"id": "peppa_3", "name": "哼哼达人", "description": "获得500积分", "points": 500, "unlockCondition": "points_500"},
+        {"id": "peppa_4", "name": "乔治好朋友", "description": "获得1000积分", "points": 1000, "unlockCondition": "points_1000"},
+        {"id": "peppa_5", "name": "猪爸爸认可", "description": "获得3000积分", "points": 3000, "unlockCondition": "points_3000"},
+        {"id": "peppa_6", "name": "猪妈妈表扬", "description": "获得5000积分", "points": 5000, "unlockCondition": "points_5000"},
+        {"id": "peppa_7", "name": "踩泥冠军", "description": "获得10000积分", "points": 10000, "unlockCondition": "points_10000"},
+        {"id": "peppa_8", "name": "泥坑之王", "description": "获得20000积分", "points": 20000, "unlockCondition": "points_20000"}
+      ]
+    }
+  },
+
+  "themeCharacterBadges": {
+    "nba": {
+      "description": "NBA球星徽章 - 基于球员历史地位设计",
+      "badges": [
+        {"id": "nba_kobe", "name": "科比·布莱恩特", "description": "黑曼巴，5届NBA总冠军，2届FMVP", "points": 15000, "rarity": "legendary"},
+        {"id": "nba_lebron", "name": "勒布朗·詹姆斯", "description": "小皇帝，4届NBA总冠军，4届FMVP", "points": 15000, "rarity": "legendary"},
+        {"id": "nba_jordan", "name": "迈克尔·乔丹", "description": "篮球之神，6届NBA总冠军，6届FMVP", "points": 20000, "rarity": "mythic"},
+        {"id": "nba_curry", "name": "斯蒂芬·库里", "description": "三分之神，4届NBA总冠军", "points": 12000, "rarity": "epic"},
+        {"id": "nba_durant", "name": "凯文·杜兰特", "description": "死神，2届NBA总冠军，2届FMVP", "points": 12000, "rarity": "epic"},
+        {"id": "nba_shaq", "name": "沙奎尔·奥尼尔", "description": "大鲨鱼，4届NBA总冠军，3届FMVP", "points": 13000, "rarity": "legendary"},
+        {"id": "nba_yaoming", "name": "姚明", "description": "中国长城，NBA名人堂成员", "points": 10000, "rarity": "rare"},
+        {"id": "nba_jeremylin", "name": "林书豪", "description": "林疯狂，NBA总冠军成员", "points": 8000, "rarity": "rare"},
+        {"id": "nba_tmac", "name": "特雷西·麦克格雷迪", "description": "麦迪，2届NBA得分王，名人堂成员", "points": 10000, "rarity": "rare"},
+        {"id": "nba_duncan", "name": "蒂姆·邓肯", "description": "石佛，5届NBA总冠军，3届FMVP", "points": 13000, "rarity": "legendary"}
+      ]
+    },
+    "music_star": {
+      "description": "音乐明星徽章",
+      "badges": [
+        {"id": "music_taylor", "name": "泰勒·斯威夫特", "description": "霉霉，格莱美多次获奖歌手", "points": 12000, "rarity": "epic"},
+        {"id": "music_beethoven", "name": "贝多芬", "description": "音乐之父，古典音乐大师", "points": 15000, "rarity": "legendary"},
+        {"id": "music_mozart", "name": "莫扎特", "description": "音乐神童，古典音乐大师", "points": 15000, "rarity": "legendary"},
+        {"id": "music_queen", "name": "皇后乐队", "description": "摇滚传奇，-we Will Rock You", "points": 10000, "rarity": "rare"},
+        {"id": "music_jaychou", "name": "周杰伦", "description": "华语乐坛天王", "points": 10000, "rarity": "rare"},
+        {"id": "music_michael", "name": "迈克尔·杰克逊", "description": "流行音乐之王", "points": 15000, "rarity": "legendary"},
+        {"id": "music_adele", "name": "阿黛尔", "description": "格莱美宠儿", "points": 8000, "rarity": "rare"},
+        {"id": "music_bach", "name": "巴赫", "description": "西方音乐之父", "points": 14000, "rarity": "legendary"},
+        {"id": "music_liuhuan", "name": "刘欢", "description": "华语乐坛教父级人物", "points": 8000, "rarity": "rare"},
+        {"id": "music_jaychou2", "name": "林俊杰", "description": "华语创作天王", "points": 6000, "rarity": "uncommon"}
+      ]
+    },
+    "movie_star": {
+      "description": "电影明星徽章",
+      "badges": [
+        {"id": "movie_ironman", "name": "钢铁侠", "description": "漫威核心，复联灵魂人物", "points": 10000, "rarity": "rare"},
+        {"id": "movie_spider", "name": "蜘蛛侠", "description": "漫威最受欢迎超级英雄", "points": 10000, "rarity": "rare"},
+        {"id": "movie_batman", "name": "蝙蝠侠", "description": "DC正义联盟核心", "points": 12000, "rarity": "epic"},
+        {"id": "movie_chaplin", "name": "查理·卓别林", "description": "喜剧之王，奥斯卡终身成就", "points": 15000, "rarity": "legendary"},
+        {"id": "movie_dengchao", "name": "邓超", "description": "中国一线男演员", "points": 6000, "rarity": "uncommon"},
+        {"id": "movie_zhangziyi", "name": "章子怡", "description": "国际章，奥斯卡评委", "points": 8000, "rarity": "rare"},
+        {"id": "movie_liandapeng", "name": "莱昂纳多·迪卡普里奥", "description": "小李子，奥斯卡影帝", "points": 12000, "rarity": "epic"},
+        {"id": "movie_tomhanks", "name": "汤姆·汉克斯", "description": "阿甘正传主演，奥斯卡影帝", "points": 13000, "rarity": "legendary"},
+        {"id": "movie_wukong", "name": "齐天大圣", "description": "孙悟空，西游记经典", "points": 10000, "rarity": "rare"},
+        {"id": "movie_gaoming", "name": "高圆圆", "description": "国民女神", "points": 5000, "rarity": "uncommon"}
+      ]
+    },
+    "ancient_china": {
+      "description": "古代人物徽章",
+      "badges": [
+        {"id": "ancient_li_bai", "name": "李白", "description": "诗仙，唐代伟大诗人", "points": 12000, "rarity": "epic"},
+        {"id": "ancient_dufu", "name": "杜甫", "description": "诗圣，唐代伟大诗人", "points": 12000, "rarity": "epic"},
+        {"id": "ancient_sushi", "name": "苏轼", "description": "东坡居士，北宋文豪", "points": 12000, "rarity": "epic"},
+        {"id": "ancient_yuefei", "name": "岳飞", "description": "民族英雄，精忠报国", "points": 10000, "rarity": "rare"},
+        {"id": "ancient_zhangfei", "name": "张飞", "description": "蜀汉猛将，当阳桥一声吼", "points": 8000, "rarity": "rare"},
+        {"id": "ancient_guanyu", "name": "关羽", "description": "武圣，忠义化身", "points": 10000, "rarity": "rare"},
+        {"id": "ancient_zhaoyun", "name": "赵云", "description": "常胜将军，单骑救主", "points": 9000, "rarity": "rare"},
+        {"id": "ancient_luoyang", "name": "武则天", "description": "中国唯一女皇帝", "points": 13000, "rarity": "legendary"},
+        {"id": "ancient_qinshihuang", "name": "秦始皇", "description": "千古一帝，统一六国", "points": 15000, "rarity": "mythic"},
+        {"id": "ancient_sunwukong", "name": "孙悟空", "description": "齐天大圣，西游记主角", "points": 10000, "rarity": "rare"}
+      ]
+    },
+    "peppa_pig": {
+      "description": "小猪佩奇家族徽章",
+      "badges": [
+        {"id": "peppa_peppa", "name": "佩奇", "description": "小猪佩奇主人公", "points": 3000, "rarity": "common"},
+        {"id": "peppa_george", "name": "乔治", "description": "佩奇的弟弟，爱哭鬼", "points": 3000, "rarity": "common"},
+        {"id": "peppa_daddy", "name": "猪爸爸", "description": "佩奇的爸爸，工作狂", "points": 5000, "rarity": "uncommon"},
+        {"id": "peppa_mommy", "name": "猪妈妈", "description": "佩奇的妈妈，很温柔", "points": 5000, "rarity": "uncommon"},
+        {"id": "peppa_grandpa", "name": "猪爷爷", "description": "佩奇的爷爷，有游艇", "points": 8000, "rarity": "rare"},
+        {"id": "peppa_grandma", "name": "猪奶奶", "description": "佩奇的奶奶，很慈祥", "points": 8000, "rarity": "rare"},
+        {"id": "peppa_suzy", "name": "苏西羊", "description": "佩奇最好的朋友", "points": 6000, "rarity": "uncommon"},
+        {"id": "peppa_danny", "name": "丹尼狗", "description": "佩奇的朋友们", "points": 5000, "rarity": "uncommon"},
+        {"id": "peppa_zoe", "name": "佐伊", "description": "小斑马，佩奇的同学", "points": 5000, "rarity": "uncommon"},
+        {"id": "peppa_rebecca", "name": "瑞贝卡", "description": "小红帽，佩奇的同学", "points": 5000, "rarity": "uncommon"}
+      ]
+    }
+  },
+
+  "rarityColors": {
+    "common": "#9E9E9E",
+    "uncommon": "#4CAF50",
+    "rare": "#2196F3",
+    "epic": "#9C27B0",
+    "legendary": "#FF9800",
+    "mythic": "#F44336"
+  }
+}

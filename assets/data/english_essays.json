@@ -1,0 +1,355 @@
+{
+  "description": "英语美文模块 - 50篇英语美文/短文（每篇约100词）",
+  "essays": [
+    {
+      "id": 1,
+      "title": "The Road Not Taken",
+      "author": "Robert Frost",
+      "wordCount": 98,
+      "content": "Two roads diverged in a yellow wood, and sorry I could not travel both and be one traveler, long I stood and looked down one as far as I could to where it bent in the undergrowth. Then took the other, as just as fair, and having perhaps the better claim, because it was grassy and wanted wear. Oh, I kept the first for another day! Yet knowing how way leads on to way, I doubted if I should ever come back."
+    },
+    {
+      "id": 2,
+      "title": "I Have a Dream",
+      "author": "Martin Luther King Jr.",
+      "wordCount": 102,
+      "content": "I have a dream that one day this nation will rise up and live out the true meaning of its creed. We hold these truths to be self-evident that all men are created equal. I have a dream that one day on the red hills of Georgia the sons of former slaves and the sons of former slave owners will be able to sit down together at the table of brotherhood."
+    },
+    {
+      "id": 3,
+      "title": "To Be or Not To Be",
+      "author": "William Shakespeare",
+      "wordCount": 95,
+      "content": "To be or not to be, that is the question. Whether it is nobler in the mind to suffer the slings and arrows of outrageous fortune, or to take arms against a sea of troubles. And by opposing end them, to die, to sleep no more. And by a sleep to say we end the heart-ache and the thousand natural shocks that flesh is heir to."
+    },
+    {
+      "id": 4,
+      "title": "The Gift of the Magi",
+      "author": "O. Henry",
+      "wordCount": 105,
+      "content": "One dollar and eighty-seven cents. That was all. And sixty cents of it was in pennies. Three times Della counted it. One dollar and eighty-seven cents. And the next day would be Christmas. There was clearly nothing to do but flop down on the shabby little couch and howl. So Della did it. Which instigates the moral reflection that life is made up of sobs, sniffles, and smiles."
+    },
+    {
+      "id": 5,
+      "title": "Love of Science",
+      "author": "Francis Bacon",
+      "wordCount": 88,
+      "content": "Science is not a book that is put to rest once it is finished. It is a living thing, forever growing and changing. Every day brings new discoveries, new possibilities, new questions. The joy of science is in the search, the excitement of discovery. A scientist must be willing to question everything, to challenge old ideas, and to never stop learning."
+    },
+    {
+      "id": 6,
+      "title": "The Last Leaf",
+      "author": "O. Henry",
+      "wordCount": 102,
+      "content": "In the poorest part of the city, there lived two young artists. One was from Maine, the other from California. They met in an art school and became friends. They shared a small studio apartment with a window that faced an old brick wall. When autumn came, the leaves began to fall. One of the young artists grew very ill with pneumonia. Her friend tried everything to save her."
+    },
+    {
+      "id": 7,
+      "title": "On Love",
+      "author": "Gibran",
+      "wordCount": 95,
+      "content": "When love beckons to you, follow him, Though his ways are hard and steep. And when his wings enfold you yield to him, Though the sword hidden among his pinions may wound you. When he speaks to you believe in him, Though his voice may shatter your dreams as the north wind shatters the garden. For even as love crowns you so shall he crucify you."
+    },
+    {
+      "id": 8,
+      "title": "The Nightengale and the Rose",
+      "author": "Oscar Wilde",
+      "wordCount": 98,
+      "content": "She said that she would dance with me if I brought her red roses, cried the young student. But in all my garden there is no red rose. From his nest the nightingale heard his words, and she looked out through the leaves and was sad. No red rose in all my garden, he wept. My garden has no red rose. Then my voice will teach the rose what to do."
+    },
+    {
+      "id": 9,
+      "title": "A Dream Within a Dream",
+      "author": "Edgar Allan Poe",
+      "wordCount": 89,
+      "content": "I stand amid the roar of a surf-tormented shore, and I hold within my hand grains of the golden sand. How few, yet how they creep through my fingers to the deep while I weep, while I weep. Oh God, can I not grasp them with a tighter clasp? Oh God, can I not save one from the hot concrete? How strange, that even while I die I seem to dream."
+    },
+    {
+      "id": 10,
+      "title": "If",
+      "author": "Rudyard Kipling",
+      "wordCount": 102,
+      "content": "If you can keep your head when all about you are losing theirs and blaming it on you. If you can trust yourself when all men doubt you, but make allowance for their doubting too. If you can wait and not be tired by waiting, or being lied about, don't deal in lies. Or being hated, don't give way to hating, and yet don't look too good, nor talk too wise."
+    },
+    {
+      "id": 11,
+      "title": "The Sun",
+      "author": "Nature Essay",
+      "wordCount": 92,
+      "content": "The sun is a star that gives us light and warmth. Every morning it rises in the east and sets in the west. Without the sun, there would be no life on Earth. Plants need sunlight to grow. Animals need plants for food. We need both plants and animals. The sun also makes the seasons change. In summer it is hot because the sun is high in the sky. In winter it is cold because the sun is low."
+    },
+    {
+      "id": 12,
+      "title": "The Value of Time",
+      "author": "Motivational",
+      "wordCount": 85,
+      "content": "Time is the most valuable thing in the world. It cannot be bought, stored, or repeated. Once it is gone, it can never be recovered. We should learn to value every moment of our lives. Wasting time is like wasting our lives. Many people spend their time doing nothing useful. They do not realize that time is passing by quickly. Let us not waste a single minute."
+    },
+    {
+      "id": 13,
+      "title": "The Ocean",
+      "author": "Nature Essay",
+      "wordCount": 98,
+      "content": "The ocean covers more than seventy percent of our planet. It is home to millions of species of plants and animals. Some fish live near the surface, while others live in the deepest parts of the sea. The ocean also affects our weather. It stores heat from the sun and moves it around the world through currents. Many people earn their living from the ocean by fishing or sailing."
+    },
+    {
+      "id": 14,
+      "title": "The Power of Kindness",
+      "author": "Inspirational",
+      "wordCount": 90,
+      "content": "Kindness is one of the greatest virtues a person can have. A kind person sees others with love and compassion. Small acts of kindness can make a big difference in someone's life. A smile, a kind word, or a helping hand can brighten someone's day. Kindness costs nothing but gives everything. It makes the world a better place for everyone."
+    },
+    {
+      "id": 15,
+      "title": "The Four Seasons",
+      "author": "Nature Essay",
+      "wordCount": 95,
+      "content": "There are four seasons in a year: spring, summer, autumn, and winter. In spring, the weather becomes warm and flowers begin to bloom. Summer is the hottest season when children enjoy their summer vacation. Autumn brings cooler weather and the leaves change color. Winter is the coldest season when we can see snow. Each season has its own beauty and brings different gifts to us."
+    },
+    {
+      "id": 16,
+      "title": "The Importance of Reading",
+      "author": "Educational",
+      "wordCount": 88,
+      "content": "Reading is one of the best habits we can develop. It opens the door to knowledge and helps us learn about the world. Through books, we can travel to distant lands without leaving our homes. We can learn from the experiences of others without making the same mistakes. Reading also improves our vocabulary and writing skills. It exercises our minds and keeps them sharp."
+    },
+    {
+      "id": 17,
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupery",
+      "wordCount": 100,
+      "content": "Once when I was six years old I saw a magnificent picture in a book about the jungle. It showed a serpent boa constrictor swallowing a wild beast. In the book it said: boa constrictors swallow their prey whole, without chewing. Then they fall asleep for six months while they digest. I thought a lot about adventures in the jungle. I picked up my colored pencils and went to work."
+    },
+    {
+      "id": 18,
+      "title": "Friendship",
+      "author": "Inspirational",
+      "wordCount": 86,
+      "content": "A friend is a person who knows all about you and still loves you. Friendship is one of the most beautiful things in life. True friends are hard to find and keep. A good friend will stand by you in good times and bad. They will share your joys and sorrows. Friendship needs care and attention like any other precious thing. A true friend is a treasure."
+    },
+    {
+      "id": 19,
+      "title": "The Moon",
+      "author": "Nature Essay",
+      "wordCount": 92,
+      "content": "The moon is Earth's only natural satellite. It reflects the light of the sun, making it shine brightly in the night sky. The moon has no light of its own. People have been fascinated by the moon for thousands of years. Ancient people used the moon to tell time and navigate. Today, astronauts have walked on the moon. It is the only place beyond Earth where humans have visited."
+    },
+    {
+      "id": 20,
+      "title": "The Art of Happiness",
+      "author": "Philosophical",
+      "wordCount": 94,
+      "content": "Happiness is not something ready-made. It comes from your own actions. The secret of happiness is not in doing what you like, but in liking what you do. True happiness is found in simple pleasures. It is not about having everything, but about being content with what you have. A kind heart and grateful spirit are the foundations of lasting happiness."
+    },
+    {
+      "id": 21,
+      "title": "The Rainforest",
+      "author": "Nature Essay",
+      "wordCount": 96,
+      "content": "Rainforests are the lungs of our planet. They produce oxygen and absorb carbon dioxide. These forests are home to more than half of the world's plant and animal species. Many medicines come from rainforest plants. Indigenous people have lived in rainforests for thousands of years. Unfortunately, rainforests are being destroyed at an alarming rate. We must protect them for future generations."
+    },
+    {
+      "id": 22,
+      "title": "The True Beauty",
+      "author": "Philosophical",
+      "wordCount": 88,
+      "content": "Beauty is not about looks alone. The true beauty is about having a beautiful soul. It is about being kind, honest, and compassionate. A beautiful person is one who sees the good in others. True beauty shines from within. It cannot be bought or made up. The most beautiful people are those whose kindness, intelligence, and love have made them truly beautiful."
+    },
+    {
+      "id": 23,
+      "title": "The Computer Age",
+      "author": "Technology",
+      "wordCount": 95,
+      "content": "Computers have changed our lives in many ways. They help us work, learn, and communicate. With computers, we can send emails instantly across the world. We can search for information on the internet. Students can do research for their homework. Businesses can keep records and serve customers better. However, we must also learn to use computers wisely and not spend too much time in front of screens."
+    },
+    {
+      "id": 24,
+      "title": "Courage",
+      "author": "Inspirational",
+      "wordCount": 90,
+      "content": "Courage is not the absence of fear. It is the decision that something is more important than fear. A courageous person is not one who never feels afraid, but one who acts despite the fear. Courage can be shown in small ways every day. Speaking up when you see something wrong is courage. Trying again after failing is courage. True courage makes us stronger."
+    },
+    {
+      "id": 25,
+      "title": "The Water Cycle",
+      "author": "Science",
+      "wordCount": 93,
+      "content": "Water is essential for all living things. The water cycle shows how water moves around our planet. The sun heats up water in oceans and lakes. Some of this water evaporates into the air. Water vapor forms clouds. When clouds become heavy, the water falls back to Earth as rain or snow. Some water flows into rivers and lakes. Some seeps into the ground. This cycle repeats forever."
+    },
+    {
+      "id": 26,
+      "title": "The Power of Dreams",
+      "author": "Motivational",
+      "wordCount": 91,
+      "content": "Dreams are the seeds of achievement. Every great accomplishment starts with a dream. When you dream big, you give yourself something to work toward. Dreams give us hope and motivation. They help us see beyond our current situation. Even when dreams seem impossible, we should never stop dreaming. With hard work and determination, dreams can come true."
+    },
+    {
+      "id": 27,
+      "title": "The Library",
+      "author": "Educational",
+      "wordCount": 87,
+      "content": "A library is a treasure house of knowledge. It contains millions of books on every subject imaginable. Libraries are free for everyone to use. They provide a quiet place to read and study. Students can find books to help with their homework. Researchers can discover new information. Libraries also offer computers and internet access. They are important centers of learning in every community."
+    },
+    {
+      "id": 28,
+      "title": "The Value of Failure",
+      "author": "Motivational",
+      "wordCount": 89,
+      "content": "Failure is not the opposite of success. It is a part of success. Every successful person has failed many times before succeeding. Failure teaches us important lessons. It shows us what does not work so we can try different approaches. People who never fail often never learn and grow. We should not be afraid of failure. Instead, we should learn from it and try again."
+    },
+    {
+      "id": 29,
+      "title": "The Stars",
+      "author": "Nature Essay",
+      "wordCount": 94,
+      "content": "On a clear night, we can see thousands of stars in the sky. Stars are enormous balls of hot gas that produce light and heat. Our sun is actually a star, though it appears much larger than other stars because it is so close to Earth. Stars are very far away. The light we see from some stars left them millions of years ago. Ancient people used stars to navigate and tell stories."
+    },
+    {
+      "id": 30,
+      "title": "The Habit of Exercise",
+      "author": "Health",
+      "wordCount": 92,
+      "content": "Regular exercise is one of the best things we can do for our health. It strengthens our muscles and bones. Exercise helps our heart work better. It can make us feel happier and less stressed. Walking, running, swimming, and cycling are all good forms of exercise. We should try to exercise for at least thirty minutes every day. A healthy body leads to a healthy mind."
+    },
+    {
+      "id": 31,
+      "title": "The Wind",
+      "author": "Nature Essay",
+      "wordCount": 90,
+      "content": "The wind is moving air. It is invisible but we can feel and see its effects. The wind moves clouds and weather patterns around the world. It carries seeds to new places where they can grow. Wind can be gentle like a whisper or powerful like a storm. People have used wind energy for centuries to power ships and windmills. The wind is an important force of nature."
+    },
+    {
+      "id": 32,
+      "title": "The Magic of Reading",
+      "author": "Literary",
+      "wordCount": 96,
+      "content": "When you read a book, you enter a new world. Words on pages come alive in your imagination. You can become friends with characters who never existed. You can visit places that exist only in dreams. Reading takes you on adventures without leaving your chair. It expands your mind and feeds your soul. A good book can make you laugh, cry, and think. That is the magic of reading."
+    },
+    {
+      "id": 33,
+      "title": "The Mountain",
+      "author": "Nature Essay",
+      "wordCount": 93,
+      "content": "Mountains are the tallest landforms on Earth. Some mountains are so high that their peaks are covered with snow all year round. The air at high altitudes is thin and cold. Mountains are home to many unique plants and animals. They also provide water for millions of people. Rivers often start in mountains and flow down to the sea. Climbing a mountain takes courage and determination."
+    },
+    {
+      "id": 34,
+      "title": "The Power of Gratitude",
+      "author": "Philosophical",
+      "wordCount": 88,
+      "content": "Gratitude is the feeling of being thankful. It is one of the most powerful emotions we can feel. When we are grateful, we notice the good things in our lives. We appreciate what we have instead of focusing on what we lack. Gratitude makes us happier and more satisfied. It improves our relationships with others. Taking time each day to be grateful can change our whole outlook on life."
+    },
+    {
+      "id": 35,
+      "title": "The Desert",
+      "author": "Nature Essay",
+      "wordCount": 95,
+      "content": "Deserts are places with very little rainfall. They may be hot during the day but cold at night. Despite the harsh conditions, many plants and animals live in deserts. Cacti store water in their thick stems. Desert animals often come out at night when it is cooler. Some deserts have sand dunes that shift with the wind. Deserts cover about one-fifth of Earth's surface."
+    },
+    {
+      "id": 36,
+      "title": "The Importance of Family",
+      "author": "Inspirational",
+      "wordCount": 91,
+      "content": "Family is the most important thing in our lives. It is where we are born and raised. Our family teaches us right from wrong. They support us when we are struggling and celebrate with us when we succeed. No matter what happens, family members are always there for each other. The love of family gives us strength and courage. We should treasure our family every day."
+    },
+    {
+      "id": 37,
+      "title": "The Butterfly",
+      "author": "Nature Essay",
+      "wordCount": 94,
+      "content": "Butterflies are one of the most beautiful insects in the world. They start their lives as caterpillars. The caterpillar spins a cocoon and changes inside. After some time, a beautiful butterfly emerges. Butterflies have large, colorful wings. They drink nectar from flowers using a long tube. Some butterflies travel thousands of miles during migration. Their wings seem to carry them through the air like magic."
+    },
+    {
+      "id": 38,
+      "title": "The Secret of Success",
+      "author": "Motivational",
+      "wordCount": 89,
+      "content": "Success is not given to anyone. It is earned through hard work and dedication. There are no shortcuts to success. People who succeed have usually failed many times before. They never give up when things get difficult. They keep learning and improving. Success requires patience and persistence. The secret to success is simple: work hard, stay focused, and never stop believing in yourself."
+    },
+    {
+      "id": 39,
+      "title": "The River",
+      "author": "Nature Essay",
+      "wordCount": 92,
+      "content": "Rivers are flowing bodies of fresh water. They start from mountains or underground springs. As rivers flow, they carve paths through the land. They create valleys and canyons over millions of years. Rivers provide water for drinking and farming. Many cities and towns were built along rivers. Fish live in rivers, and birds visit them to hunt. Rivers flow into the sea, completing the water cycle."
+    },
+    {
+      "id": 40,
+      "title": "The Tree",
+      "author": "Nature Essay",
+      "wordCount": 90,
+      "content": "Trees are the longest-living organisms on Earth. Some trees can live for thousands of years. Trees provide many benefits to us and the environment. They clean the air by absorbing carbon dioxide. They provide shade and shelter. Trees give us fruit, wood, and many other products. Without trees, life on Earth would be very different. We should plant more trees and protect existing forests."
+    },
+    {
+      "id": 41,
+      "title": "The Courage to Change",
+      "author": "Motivational",
+      "wordCount": 93,
+      "content": "Change is a part of life. Nothing in the world stays the same forever. Sometimes we resist change because it makes us uncomfortable. But change also brings new opportunities. It helps us grow and learn. Being brave enough to change can lead to better things. We should face change with courage and an open mind. The willingness to change is the beginning of progress."
+    },
+    {
+      "id": 42,
+      "title": "The Bird",
+      "author": "Nature Essay",
+      "wordCount": 91,
+      "content": "Birds are animals with feathers and wings. Most birds can fly, though some cannot. Birds build nests to lay their eggs and raise their young. Different birds live in different habitats. Some live in forests, others in deserts or near water. Birds come in all sizes, from tiny hummingbirds to large eagles. Their songs fill the air with music. Watching birds can bring great joy to our lives."
+    },
+    {
+      "id": 43,
+      "title": "The Beauty of Nature",
+      "author": "Nature Essay",
+      "wordCount": 94,
+      "content": "Nature is full of beauty in countless forms. From tiny flowers to massive mountains, everything in nature has its own beauty. The sunrise and sunset paint the sky with colors. Stars twinkle in the night sky. Rainbows appear after storms. Birds sing sweet songs in the trees. Nature's beauty can heal our hearts and calm our minds. We should appreciate and protect the natural world around us."
+    },
+    {
+      "id": 44,
+      "title": "The Student Life",
+      "author": "Educational",
+      "wordCount": 88,
+      "content": "Being a student is an important time in life. Students learn new things every day. They study subjects like math, science, language, and history. School is not just about grades. It is also about making friends and learning to work with others. Students develop habits that will help them throughout their lives. The things we learn in school shape our futures and help us achieve our dreams."
+    },
+    {
+      "id": 45,
+      "title": "The Dog",
+      "author": "Nature Essay",
+      "wordCount": 92,
+      "content": "Dogs have been humans' best friends for thousands of years. They are loyal and loving companions. Dogs come in many different breeds and sizes. Some are small enough to fit in your hand, while others are as tall as a person. Dogs can be trained to help people in many ways. They guide the blind, guard property, and even detect diseases. A dog's loyalty never wavers."
+    },
+    {
+      "id": 46,
+      "title": "The Power of Perseverance",
+      "author": "Motivational",
+      "wordCount": 90,
+      "content": "Perseverance means never giving up. It is the determination to keep trying even when things are hard. Many great achievements were accomplished through perseverance. People who succeed are not those who never fail, but those who never quit. The road to success is often filled with obstacles. But with perseverance, we can overcome any challenge. Keep going, and success will come."
+    },
+    {
+      "id": 47,
+      "title": "The Flower",
+      "author": "Nature Essay",
+      "wordCount": 93,
+      "content": "Flowers are one of nature's most beautiful creations. They come in countless colors, shapes, and sizes. Flowers have a sweet scent that attracts bees and butterflies. These insects help flowers make seeds by carrying pollen. People give flowers to show love and appreciation. Roses, tulips, and sunflowers are some of the most popular flowers. A single flower can brighten someone's day."
+    },
+    {
+      "id": 48,
+      "title": "The Student and the Teacher",
+      "author": "Educational",
+      "wordCount": 89,
+      "content": "Teachers play an important role in every student's life. They share knowledge and help students understand difficult concepts. Good teachers inspire their students to learn and grow. They encourage questions and celebrate achievements. Students learn from teachers not only in books but also in life lessons. The relationship between a teacher and student is special. It can last a lifetime."
+    },
+    {
+      "id": 49,
+      "title": "The Morning",
+      "author": "Nature Essay",
+      "wordCount": 91,
+      "content": "Morning is the start of a new day. The sun rises slowly, painting the sky in shades of orange and pink. Birds begin their morning songs. The air is fresh and cool. Many people start their day with exercise or meditation. Morning is a time for planning and setting goals. How we spend our morning often affects the rest of our day. Early to bed and early to rise makes a person healthy and wise."
+    },
+    {
+      "id": 50,
+      "title": "The Future",
+      "author": "Philosophical",
+      "wordCount": 95,
+      "content": "The future is unknown and full of possibilities. We cannot predict what will happen, but we can prepare for it. Education and skills will help us face future challenges. New technologies will change how we live and work. We must also protect our environment for future generations. The choices we make today shape the world of tomorrow. Our dreams and actions today create our future."
+    }
+  ]
+}

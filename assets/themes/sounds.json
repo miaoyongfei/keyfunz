@@ -1,0 +1,169 @@
+{
+  "description": "Keyfunz 音效配置文件 - 每套主题包含打字音、正确音、错误音、游戏音效、UI音效",
+  "soundTypes": {
+    "typing": {
+      "name": "打字音",
+      "description": "每次按键的声音",
+      "files": {
+        "default": "assets/sounds/default/typing/keystroke.mp3",
+        "mechanical": "assets/sounds/mechanical/typing/keystroke.mp3",
+        "soft": "assets/sounds/soft/typing/keystroke.mp3"
+      }
+    },
+    "correct": {
+      "name": "正确音",
+      "description": "输入正确时的声音",
+      "files": {
+        "default": "assets/sounds/default/correct/success.mp3",
+        "chime": "assets/sounds/chime/correct/success.mp3",
+        "ding": "assets/sounds/ding/correct/success.mp3"
+      }
+    },
+    "wrong": {
+      "name": "错误音",
+      "description": "输入错误时的声音",
+      "files": {
+        "default": "assets/sounds/default/wrong/error.mp3",
+        "buzz": "assets/sounds/buzz/wrong/error.mp3",
+        "soft": "assets/sounds/soft/wrong/error.mp3"
+      }
+    },
+    "levelComplete": {
+      "name": "通关音",
+      "description": "关卡完成时的声音",
+      "files": {
+        "default": "assets/sounds/default/level_complete/victory.mp3",
+        "fanfare": "assets/sounds/fanfare/level_complete/victory.mp3",
+        "applause": "assets/sounds/applause/level_complete/victory.mp3"
+      }
+    },
+    "gameJump": {
+      "name": "跳跃音",
+      "description": "青蛙跳跃声音",
+      "files": {
+        "default": "assets/sounds/default/game/frog_jump.mp3",
+        "ribbit": "assets/sounds/frog/ribbit.mp3",
+        "splash": "assets/sounds/splash/game/splash.mp3"
+      }
+    },
+    "gameHit": {
+      "name": "击中音",
+      "description": "射击游戏击中目标声音",
+      "files": {
+        "default": "assets/sounds/default/game/hit.mp3",
+        "shoot": "assets/sounds/shoot/game/shoot.mp3",
+        "explosion": "assets/sounds/explosion/game/explosion.mp3"
+      }
+    },
+    "gameMiss": {
+      "name": "失误音",
+      "description": "游戏失误/生命减少声音",
+      "files": {
+        "default": "assets/sounds/default/game/miss.mp3",
+        "whomp": "assets/sounds/whomp/game/whomp.mp3",
+        "sad": "assets/sounds/sad/game/sad.mp3"
+      }
+    },
+    "gameWin": {
+      "name": "游戏胜利音",
+      "description": "游戏胜利声音",
+      "files": {
+        "default": "assets/sounds/default/game/win.mp3",
+        "trophy": "assets/sounds/trophy/game/trophy.mp3",
+        "cheer": "assets/sounds/cheer/game/cheer.mp3"
+      }
+    },
+    "gameLose": {
+      "name": "游戏失败音",
+      "description": "游戏失败声音",
+      "files": {
+        "default": "assets/sounds/default/game/lose.mp3",
+        "sad": "assets/sounds/sad/game/sad.mp3",
+        "tryagain": "assets/sounds/tryagain/game/tryagain.mp3"
+      }
+    },
+    "uiClick": {
+      "name": "UI点击音",
+      "description": "按钮点击声音",
+      "files": {
+        "default": "assets/sounds/default/ui/click.mp3",
+        "pop": "assets/sounds/pop/ui/pop.mp3",
+        "soft": "assets/sounds/soft/ui/click.mp3"
+      }
+    }
+  },
+  "themeSoundPresets": {
+    "default": {
+      "typing": "default",
+      "correct": "default",
+      "wrong": "default",
+      "levelComplete": "default",
+      "gameJump": "default",
+      "gameHit": "default",
+      "gameMiss": "default",
+      "gameWin": "default",
+      "gameLose": "default",
+      "uiClick": "default"
+    },
+    "nba": {
+      "typing": "mechanical",
+      "correct": "chime",
+      "wrong": "buzz",
+      "levelComplete": "fanfare",
+      "gameJump": "splash",
+      "gameHit": "shoot",
+      "gameMiss": "whomp",
+      "gameWin": "cheer",
+      "gameLose": "sad",
+      "uiClick": "pop"
+    },
+    "music_star": {
+      "typing": "soft",
+      "correct": "ding",
+      "wrong": "soft",
+      "levelComplete": "fanfare",
+      "gameJump": "ribbit",
+      "gameHit": "explosion",
+      "gameMiss": "whomp",
+      "gameWin": "trophy",
+      "gameLose": "sad",
+      "uiClick": "pop"
+    },
+    "movie_star": {
+      "typing": "mechanical",
+      "correct": "chime",
+      "wrong": "buzz",
+      "levelComplete": "applause",
+      "gameJump": "splash",
+      "gameHit": "shoot",
+      "gameMiss": "whomp",
+      "gameWin": "trophy",
+      "gameLose": "tryagain",
+      "uiClick": "click"
+    },
+    "ancient_china": {
+      "typing": "soft",
+      "correct": "chime",
+      "wrong": "soft",
+      "levelComplete": "chime",
+      "gameJump": "ribbit",
+      "gameHit": "ding",
+      "gameMiss": "soft",
+      "gameWin": "chime",
+      "gameLose": "soft",
+      "uiClick": "soft"
+    },
+    "peppa_pig": {
+      "typing": "soft",
+      "correct": "chime",
+      "wrong": "soft",
+      "levelComplete": "applause",
+      "gameJump": "ribbit",
+      "gameHit": "pop",
+      "gameMiss": "sad",
+      "gameWin": "cheer",
+      "gameLose": "tryagain",
+      "uiClick": "pop"
+    }
+  }
+}

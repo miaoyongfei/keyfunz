@@ -1,0 +1,680 @@
+{
+  "description": "古诗词模块 - 小学初中必备古诗词（共75首，按字数排序）",
+  "poems": [
+    {
+      "id": 1,
+      "title": "咏鹅",
+      "author": "骆宾王",
+      "dynasty": "唐",
+      "charCount": 8,
+      "text": "鹅鹅鹅，曲项向天歌。白毛浮绿水，红掌拨清波。",
+      "pinyin": "e e e ， qu xiang xiang tian ge 。 bai mao fu lv shui ， hong zhang bo qing bo 。"
+    },
+    {
+      "id": 2,
+      "title": "画",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "远看山有色，近听水无声。春去花还在，人来鸟不惊。",
+      "pinyin": "yuan kan shan you se ， jin ting shui wu sheng 。 chun qu hua hai zai ， ren lai niao bu jing 。"
+    },
+    {
+      "id": 3,
+      "title": "悯农（其二）",
+      "author": "李绅",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "锄禾日当午，汗滴禾下土。谁知盘中餐，粒粒皆辛苦。",
+      "pinyin": "chu he ri dang wu ， han di he xia tu 。 shui zhi pan zhong can ， li li jie xin ku 。"
+    },
+    {
+      "id": 4,
+      "title": "静夜思",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "床前明月光，疑是地上霜。举头望明月，低头思故乡。",
+      "pinyin": "chuang qian ming yue guang ， yi shi di shang shuang 。 ju tou wang ming yue ， di tou si gu xiang 。"
+    },
+    {
+      "id": 5,
+      "title": "登鹳雀楼",
+      "author": "王之涣",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "白日依山尽，黄河入海流。欲穷千里目，更上一层楼。",
+      "pinyin": "bai ri yi shan jin ， huang he ru hai liu 。 yu qiong qian li mu ， geng shang yi ceng lou 。"
+    },
+    {
+      "id": 6,
+      "title": "春晓",
+      "author": "孟浩然",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。",
+      "pinyin": "chun mian bu jue xiao ， chu chu wen ti niao 。 ye lai feng yu sheng ， hua luo zhi duo shao 。"
+    },
+    {
+      "id": 7,
+      "title": "鹿柴",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "空山不见人，但闻人语响。返景入深林，复照青苔上。",
+      "pinyin": "kong shan bu jian ren ， dan wen ren yu xiang 。 fan jing ru shen lin ， fu zhao qing tai shang 。"
+    },
+    {
+      "id": 8,
+      "title": "相思",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "红豆生南国，春来发几枝。愿君多采撷，此物最相思。",
+      "pinyin": "hong dou sheng nan guo ， chun lai fa ji zhi 。 yuan jun duo cai xie ， ci wu zui xiang si 。"
+    },
+    {
+      "id": 9,
+      "title": "问刘十九",
+      "author": "白居易",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "绿蚁新醅酒，红泥小火炉。晚来天欲雪，能饮一杯无？",
+      "pinyin": "lv yi xin pei jiu ， hong ni xiao huo lu 。 wan lai tian yu xue ， neng yin yi bei wu ？"
+    },
+    {
+      "id": 10,
+      "title": "怨情",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "美人卷珠帘，深坐蹙蛾眉。但见泪痕湿，不知心恨谁。",
+      "pinyin": "mei ren juan zhu lian ， shen zuo cu e mei 。 dan jian lei hen shi ， bu zhi xin hen shui 。"
+    },
+    {
+      "id": 11,
+      "title": "登乐游原",
+      "author": "李商隐",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "向晚意不适，驱车登古原。夕阳无限好，只是近黄昏。",
+      "pinyin": "xiang wan yi bu shi ， qu che deng gu yuan 。 xi yang wu xian hao ， zhi shi jin huang hun 。"
+    },
+    {
+      "id": 12,
+      "title": "听弹琴",
+      "author": "刘长卿",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "泠泠七弦上，静听松风寒。古调虽自爱，今人多不弹。",
+      "pinyin": "ling ling qi xian shang ， jing ting song feng han 。 gu diao sui zi ai ， jin ren duo bu dan 。"
+    },
+    {
+      "id": 13,
+      "title": "八阵图",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "功盖三分国，名成八阵图。江流石不转，遗恨失吞吴。",
+      "pinyin": "gong gai san fen guo ， ming cheng ba zhen tu 。 jiang liu shi bu zhuan ， yi hen shi tun wu 。"
+    },
+    {
+      "id": 14,
+      "title": "竹里馆",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "独坐幽篁里，弹琴复长啸。深林人不知，明月来相照。",
+      "pinyin": "du zuo you huang li ， tan qin fu chang xiao 。 shen lin ren bu zhi ， ming yue lai xiang zhao 。"
+    },
+    {
+      "id": 15,
+      "title": "鸟鸣涧",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "人闲桂花落，夜静春山空。月出惊山鸟，时鸣春涧中。",
+      "pinyin": "ren xian gui hua luo ， ye jing chun shan kong 。 yue chu jing shan niao ， shi ming chun jian zhong 。"
+    },
+    {
+      "id": 16,
+      "title": "江雪",
+      "author": "柳宗元",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "千山鸟飞绝，万径人踪灭。孤舟蓑笠翁，独钓寒江雪。",
+      "pinyin": "qian shan niao fei jue ， wan jing ren zong mie 。 gu zhou suo li weng ， du diao han jiang xue 。"
+    },
+    {
+      "id": 17,
+      "title": "寻隐者不遇",
+      "author": "贾岛",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "松下问童子，言师采药去。只在此山中，云深不知处。",
+      "pinyin": "song xia wen tong zi ， yan shi cai yao qu 。 zhi zai ci shan zhong ， yun shen bu zhi chu 。"
+    },
+    {
+      "id": 18,
+      "title": "渡汉江",
+      "author": "宋之问",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "岭外音书断，经冬复历春。近乡情更怯，不敢问来人。",
+      "pinyin": "ling wai yin shu duan ， jing dong fu li chun 。 jin xiang qing geng qie ， bu gan wen lai ren 。"
+    },
+    {
+      "id": 19,
+      "title": "塞下曲",
+      "author": "卢纶",
+      "dynasty": "唐",
+      "charCount": 20,
+      "text": "月黑雁飞高，单于夜遁逃。欲将轻骑逐，大雪满弓刀。",
+      "pinyin": "yue hei yan fei gao ， chan yu ye dun tao 。 yu jiang qing qi zhu ， da xue man gong dao 。"
+    },
+    {
+      "id": 20,
+      "title": "终南望余雪",
+      "author": "祖咏",
+      "dynasty": "唐",
+      "charCount": 24,
+      "text": "终南阴岭秀，积雪浮云端。林表明霁色，城中增暮寒。",
+      "pinyin": "zhong nan yin ling xiu ， ji xue fu yun duan 。 lin biao ming ji se ， cheng zhong zeng mu han 。"
+    },
+    {
+      "id": 21,
+      "title": "绝句（两个黄鹂）",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "两个黄鹂鸣翠柳，一行白鹭上青天。窗含西岭千秋雪，门泊东吴万里船。",
+      "pinyin": "liang ge huang li ming cui liu ， yi xing bai lu shang qing tian 。 chuang han xi ling qian qiu xue ， men po dong wu wan li chuan 。"
+    },
+    {
+      "id": 22,
+      "title": "赠汪伦",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "李白乘舟将欲行，忽闻岸上踏歌声。桃花潭水深千尺，不及汪伦送我情。",
+      "pinyin": "li bai cheng zhou jiang yu xing ， hu wen an shang ta ge sheng 。 tao hua tan shui shen qian chi ， bu ji wang lun song wo qing 。"
+    },
+    {
+      "id": 23,
+      "title": "黄鹤楼送孟浩然之广陵",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "故人西辞黄鹤楼，烟花三月下扬州。孤帆远影碧空尽，唯见长江天际流。",
+      "pinyin": "gu ren xi ci huang he lou ， yan hua san yue xia yang zhou 。 gu fan yuan ying bi kong jin ， wei jian zhang jiang tian ji liu 。"
+    },
+    {
+      "id": 24,
+      "title": "早发白帝城",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "朝辞白帝彩云间，千里江陵一日还。两岸猿声啼不住，轻舟已过万重山。",
+      "pinyin": "chao ci bai di cai yun jian ， qian li jiang ling yi ri hai 。 liang an yuan sheng ti bu zhu ， qing zhou yi guo wan zhong shan 。"
+    },
+    {
+      "id": 25,
+      "title": "望天门山",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "天门中断楚江开，碧水东流至此回。两岸青山相对出，孤帆一片日边来。",
+      "pinyin": "tian men zhong duan chu jiang kai ， bi shui dong liu zhi ci hui 。 liang an qing shan xiang dui chu ， gu fan yi pian ri bian lai 。"
+    },
+    {
+      "id": 26,
+      "title": "别董大",
+      "author": "高适",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "千里黄云白日曛，北风吹雁雪纷纷。莫愁前路无知己，天下谁人不识君。",
+      "pinyin": "qian li huang yun bai ri xun ， bei feng chui yan xue fen fen 。 mo chou qian lu wu zhi ji ， tian xia shui ren bu shi jun 。"
+    },
+    {
+      "id": 27,
+      "title": "绝句",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "迟日江山丽，春风花草香。泥融飞燕子，沙暖睡鸳鸯。",
+      "pinyin": "chi ri jiang shan li ， chun feng hua cao xiang 。 ni rong fei yan zi ， sha nuan shui yuan yang 。"
+    },
+    {
+      "id": 28,
+      "title": "江畔独步寻花",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "黄师塔前江水东，春光懒困倚微风。桃花一簇开无主，可爱深红爱浅红。",
+      "pinyin": "huang shi ta qian jiang shui dong ， chun guang lan kun yi wei feng 。 tao hua yi cu kai wu zhu ， ke ai shen hong ai qian hong 。"
+    },
+    {
+      "id": 29,
+      "title": "枫桥夜泊",
+      "author": "张继",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "月落乌啼霜满天，江枫渔火对愁眠。姑苏城外寒山寺，夜半钟声到客船。",
+      "pinyin": "yue luo wu ti shuang man tian ， jiang feng yu huo dui chou mian 。 gu su cheng wai han shan si ， ye ban zhong sheng dao ke chuan 。"
+    },
+    {
+      "id": 30,
+      "title": "滁州西涧",
+      "author": "韦应物",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "独怜幽草涧边生，上有黄鹂深树鸣。春潮带雨晚来急，野渡无人舟自横。",
+      "pinyin": "du lian you cao jian bian sheng ， shang you huang li shen shu ming 。 chun chao dai yu wan lai ji ， ye du wu ren zhou zi heng 。"
+    },
+    {
+      "id": 31,
+      "title": "清明",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "清明时节雨纷纷，路上行人欲断魂。借问酒家何处有，牧童遥指杏花村。",
+      "pinyin": "qing ming shi jie yu fen fen ， lu shang xing ren yu duan hun 。 jie wen jiu jia he chu you ， mu tong yao zhi xing hua cun 。"
+    },
+    {
+      "id": 32,
+      "title": "江南春",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "千里莺啼绿映红，水村山郭酒旗风。南朝四百八十寺，多少楼台烟雨中。",
+      "pinyin": "qian li ying ti lv ying hong ， shui cun shan guo jiu qi feng 。 nan chao si bai ba shi si ， duo shao lou tai yan yu zhong 。"
+    },
+    {
+      "id": 33,
+      "title": "泊秦淮",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "烟笼寒水月笼沙，夜泊秦淮近酒家。商女不知亡国恨，隔江犹唱后庭花。",
+      "pinyin": "yan long han shui yue long sha ， ye po qin huai jin jiu jia 。 shang nv bu zhi wang guo hen ， ge jiang you chang hou ting hua 。"
+    },
+    {
+      "id": 34,
+      "title": "山行",
+      "author": "杜牧",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "远上寒山石径斜，白云生处有人家。停车坐爱枫林晚，霜叶红于二月花。",
+      "pinyin": "yuan shang han shan shi jing xie ， bai yun sheng chu you ren jia 。 ting che zuo ai feng lin wan ， shuang ye hong yu er yue hua 。"
+    },
+    {
+      "id": 35,
+      "title": "望洞庭",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "湖光秋月两相和，潭面无风镜未磨。遥望洞庭山水翠，白银盘里一青螺。",
+      "pinyin": "hu guang qiu yue liang xiang he ， tan mian wu feng jing wei mo 。 yao wang dong ting shan shui cui ， bai yin pan li yi qing luo 。"
+    },
+    {
+      "id": 36,
+      "title": "浪淘沙",
+      "author": "刘禹锡",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "九曲黄河万里沙，浪淘风簸自天涯。如今直上银河去，同到牵牛织女家。",
+      "pinyin": "jiu qu huang he wan li sha ， lang tao feng bo zi tian ya 。 ru jin zhi shang yin he qu ， tong dao qian niu zhi nv jia 。"
+    },
+    {
+      "id": 37,
+      "title": "蜂",
+      "author": "罗隐",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "不论平地与山尖，无限风光尽被占。采得百花成蜜后，为谁辛苦为谁甜？",
+      "pinyin": "bu lun ping di yu shan jian ， wu xian feng guang jin bei zhan 。 cai de bai hua cheng mi hou ， wei shui xin ku wei shui tian ？"
+    },
+    {
+      "id": 38,
+      "title": "暮江吟",
+      "author": "白居易",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "一道残阳铺水中，半江瑟瑟半江红。可怜九月初三夜，露似真珠月似弓。",
+      "pinyin": "yi dao can yang pu shui zhong ， ban jiang se se ban jiang hong 。 ke lian jiu yue chu san ye ， lu shi zhen zhu yue shi gong 。"
+    },
+    {
+      "id": 39,
+      "title": "凉州词",
+      "author": "王翰",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "葡萄美酒夜光杯，欲饮琵琶马上催。醉卧沙场君莫笑，古来征战几人回？",
+      "pinyin": "pu tao mei jiu ye guang bei ， yu yin pi pa ma shang cui 。 zui wo sha chang jun mo xiao ， gu lai zheng zhan ji ren hui ？"
+    },
+    {
+      "id": 40,
+      "title": "出塞",
+      "author": "王昌龄",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "秦时明月汉时关，万里长征人未还。但使龙城飞将在，不教胡马度阴山。",
+      "pinyin": "qin shi ming yue han shi guan ， wan li chang zheng ren wei hai 。 dan shi long cheng fei jiang zai ， bu jiao hu ma du yin shan 。"
+    },
+    {
+      "id": 41,
+      "title": "从军行",
+      "author": "王昌龄",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "青海长云暗雪山，孤城遥望玉门关。黄沙百战穿金甲，不破楼兰终不还。",
+      "pinyin": "qing hai zhang yun an xue shan ， gu cheng yao wang yu men guan 。 huang sha bai zhan chuan jin jia ， bu po lou lan zhong bu hai 。"
+    },
+    {
+      "id": 42,
+      "title": "芙蓉楼送辛渐",
+      "author": "王昌龄",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "寒雨连江夜入吴，平明送客楚山孤。洛阳亲友如相问，一片冰心在玉壶。",
+      "pinyin": "han yu lian jiang ye ru wu ， ping ming song ke chu shan gu 。 luo yang qin you ru xiang wen ， yi pian bing xin zai yu hu 。"
+    },
+    {
+      "id": 43,
+      "title": "送元二使安西",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 28,
+      "text": "渭城朝雨浥轻尘，客舍青青柳色新。劝君更尽一杯酒，西出阳关无故人。",
+      "pinyin": "wei cheng chao yu yi qing chen ， ke she qing qing liu se xin 。 quan jun geng jin yi bei jiu ， xi chu yang guan wu gu ren 。"
+    },
+    {
+      "id": 44,
+      "title": "望庐山瀑布",
+      "author": "李白",
+      "dynasty": "唐",
+      "charCount": 30,
+      "text": "日照香炉生紫烟，遥看瀑布挂前川。飞流直下三千尺，疑是银河落九天。",
+      "pinyin": "ri zhao xiang lu sheng zi yan ， yao kan pu bu gua qian chuan 。 fei liu zhi xia san qian chi ， yi shi yin he luo jiu tian 。"
+    },
+    {
+      "id": 45,
+      "title": "山居秋暝",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 40,
+      "text": "空山新雨后，天气晚来秋。明月松间照，清泉石上流。",
+      "pinyin": "kong shan xin yu hou ， tian qi wan lai qiu 。 ming yue song jian zhao ， qing quan shi shang liu 。"
+    },
+    {
+      "id": 46,
+      "title": "春夜喜雨",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 40,
+      "text": "好雨知时节，当春乃发生。随风潜入夜，润物细无声。",
+      "pinyin": "hao yu zhi shi jie ， dang chun nai fa sheng 。 sui feng qian ru ye ， run wu xi wu sheng 。"
+    },
+    {
+      "id": 47,
+      "title": "游子吟",
+      "author": "孟郊",
+      "dynasty": "唐",
+      "charCount": 54,
+      "text": "慈母手中线，游子身上衣。临行密密缝，意恐迟迟归。谁言寸草心，报得三春晖。",
+      "pinyin": "ci mu shou zhong xian ， you zi shen shang yi 。 lin xing mi mi feng ， yi kong chi chi gui 。 shui yan cun cao xin ， bao de san chun hui 。"
+    },
+    {
+      "id": 48,
+      "title": "钱塘湖春行",
+      "author": "白居易",
+      "dynasty": "唐",
+      "charCount": 56,
+      "text": "孤山寺北贾亭西，水面初平云脚低。几处早莺争暖树，谁家新燕啄春泥。",
+      "pinyin": "gu shan si bei jia ting xi ， shui mian chu ping yun jiao di 。 ji chu zao ying zheng nuan shu ， shui jia xin yan zhuo chun ni 。"
+    },
+    {
+      "id": 49,
+      "title": "闻官军收河南河北",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 56,
+      "text": "剑外忽传收蓟北，初闻涕泪满衣裳。却看妻子愁何在，漫卷诗书喜欲狂。",
+      "pinyin": "jian wai hu chuan shou ji bei ， chu wen ti lei man yi shang 。 que kan qi zi chou he zai ， man juan shi shu xi yu kuang 。"
+    },
+    {
+      "id": 50,
+      "title": "蜀相",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 56,
+      "text": "丞相祠堂何处寻，锦官城外柏森森。映阶碧草自春色，隔叶黄鹂空好音。",
+      "pinyin": "cheng xiang ci tang he chu xun ， jin guan cheng wai bai sen sen 。 ying jie bi cao zi chun se ， ge ye huang li kong hao yin 。"
+    },
+    {
+      "id": 51,
+      "title": "过零丁洋",
+      "author": "文天祥",
+      "dynasty": "宋",
+      "charCount": 56,
+      "text": "辛苦遭逢起一经，干戈寥落四周星。山河破碎风飘絮，身世浮沉雨打萍。",
+      "pinyin": "xin ku zao feng qi yi jing ， gan ge liao luo si zhou xing 。 shan he po sui feng piao xu ， shen shi fu chen yu da ping 。"
+    },
+    {
+      "id": 52,
+      "title": "游山西村",
+      "author": "陆游",
+      "dynasty": "宋",
+      "charCount": 48,
+      "text": "莫笑农家腊酒浑，丰年留客足鸡豚。山重水复疑无路，柳暗花明又一村。",
+      "pinyin": "mo xiao nong jia la jiu hun ， feng nian liu ke zu ji tun 。 shan chong shui fu yi wu lu ， liu an hua ming you yi cun 。"
+    },
+    {
+      "id": 53,
+      "title": "渔翁",
+      "author": "柳宗元",
+      "dynasty": "唐",
+      "charCount": 36,
+      "text": "渔翁夜傍西岩宿，晓汲清湘燃楚竹。烟销日出不见人，欸乃一声山水绿。",
+      "pinyin": "yu weng ye bang xi yan su ， xiao ji qing xiang ran chu zhu 。 yan xiao ri chu bu jian ren ， ai nai yi sheng shan shui lv 。"
+    },
+    {
+      "id": 54,
+      "title": "客至",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 50,
+      "text": "舍南舍北皆春水，但见群鸥日日来。花径不曾缘客扫，蓬门今始为君开。",
+      "pinyin": "she nan she bei jie chun shui ， dan jian qun ou ri ri lai 。 hua jing bu ceng yuan ke sao ， peng men jin shi wei jun kai 。"
+    },
+    {
+      "id": 55,
+      "title": "题李凝幽居",
+      "author": "贾岛",
+      "dynasty": "唐",
+      "charCount": 56,
+      "text": "闲居少邻并，草径入荒园。鸟宿池边树，僧敲月下门。",
+      "pinyin": "xian ju shao lin bing ， cao jing ru huang yuan 。 niao su chi bian shu ， seng qiao yue xia men 。"
+    },
+    {
+      "id": 56,
+      "title": "使至塞上",
+      "author": "王维",
+      "dynasty": "唐",
+      "charCount": 48,
+      "text": "单车欲问边，属国过居延。征蓬出汉塞，归雁入胡天。",
+      "pinyin": "dan che yu wen bian ， shu guo guo ju yan 。 zheng peng chu han sai ， gui yan ru hu tian 。"
+    },
+    {
+      "id": 57,
+      "title": "登高",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 60,
+      "text": "风急天高猿啸哀，渚清沙白鸟飞回。无边落木萧萧下，不尽长江滚滚来。",
+      "pinyin": "feng ji tian gao yuan xiao ai ， zhu qing sha bai niao fei hui 。 wu bian luo mu xiao xiao xia ， bu jin chang jiang gun gun lai 。"
+    },
+    {
+      "id": 58,
+      "title": "赋得古原草送别",
+      "author": "白居易",
+      "dynasty": "唐",
+      "charCount": 64,
+      "text": "离离原上草，一岁一枯荣。野火烧不尽，春风吹又生。",
+      "pinyin": "li li yuan shang cao ， yi sui yi ku rong 。 ye huo shao bu jin ， chun feng chui you sheng 。"
+    },
+    {
+      "id": 59,
+      "title": "茅屋为秋风所破歌",
+      "author": "杜甫",
+      "dynasty": "唐",
+      "charCount": 120,
+      "text": "八月秋高风怒号，卷我屋上三重茅。茅飞渡江洒江郊，高者挂罥长林梢。",
+      "pinyin": "ba yue qiu gao feng nu hao ， juan wo wu shang san chong mao 。 mao fei du jiang sa jiang jiao ， gao zhe gua juan zhang lin shao 。"
+    },
+    {
+      "id": 60,
+      "title": "忆江南",
+      "author": "白居易",
+      "dynasty": "唐",
+      "charCount": 27,
+      "text": "江南好，风景旧曾谙。日出江花红胜火，春来江水绿如蓝。能不忆江南？",
+      "pinyin": "jiang nan hao ， feng jing jiu ceng an 。 ri chu jiang hua hong sheng huo ， chun lai jiang shui lv ru lan 。 neng bu yi jiang nan ？"
+    },
+    {
+      "id": 61,
+      "title": "夏日绝句",
+      "author": "李清照",
+      "dynasty": "宋",
+      "charCount": 20,
+      "text": "生当作人杰，死亦为鬼雄。至今思项羽，不肯过江东。",
+      "pinyin": "sheng dang zuo ren jie ， si yi wei gui xiong 。 zhi jin si xiang yu ， bu ken guo jiang dong 。"
+    },
+    {
+      "id": 62,
+      "title": "示儿",
+      "author": "陆游",
+      "dynasty": "宋",
+      "charCount": 28,
+      "text": "死去元知万事空，但悲不见九州同。王师北定中原日，家祭无忘告乃翁。",
+      "pinyin": "si qu yuan zhi wan shi kong ， dan bei bu jian jiu zhou tong 。 wang shi bei ding zhong yuan ri ， jia ji wu wang gao nai weng 。"
+    },
+    {
+      "id": 63,
+      "title": "十一月四日风雨大作",
+      "author": "陆游",
+      "dynasty": "宋",
+      "charCount": 28,
+      "text": "僵卧孤村不自哀，尚思为国戍轮台。夜阑卧听风吹雨，铁马冰河入梦来。",
+      "pinyin": "jiang wo gu cun bu zi ai ， shang si wei guo shu lun tai 。 ye lan wo ting feng chui yu ， tie ma bing he ru meng lai 。"
+    },
+    {
+      "id": 64,
+      "title": "题西林壁",
+      "author": "苏轼",
+      "dynasty": "宋",
+      "charCount": 28,
+      "text": "横看成岭侧成峰，远近高低各不同。不识庐山真面目，只缘身在此山中。",
+      "pinyin": "heng kan cheng ling ce cheng feng ， yuan jin gao di ge bu tong 。 bu shi lu shan zhen mian mu ， zhi yuan shen zai ci shan zhong 。"
+    },
+    {
+      "id": 65,
+      "title": "饮湖上初晴后雨",
+      "author": "苏轼",
+      "dynasty": "宋",
+      "charCount": 28,
+      "text": "水光潋滟晴方好，山色空蒙雨亦奇。欲把西湖比西子，淡妆浓抹总相宜。",
+      "pinyin": "shui guang lian yan qing fang hao ， shan se kong meng yu yi qi 。 yu ba xi hu bi xi zi ， dan zhuang nong mo zong xiang yi 。"
+    },
+    {
+      "id": 66,
+      "title": "如梦令",
+      "author": "李清照",
+      "dynasty": "宋",
+      "charCount": 33,
+      "text": "常记溪亭日暮，沉醉不知归路。兴尽晚回舟，误入藕花深处。",
+      "pinyin": "chang ji xi ting ri mu ， chen zui bu zhi gui lu 。 xing jin wan hui zhou ， wu ru ou hua shen chu 。"
+    },
+    {
+      "id": 67,
+      "title": "卜算子·咏梅",
+      "author": "陆游",
+      "dynasty": "宋",
+      "charCount": 36,
+      "text": "驿外断桥边，寂寞开无主。已是黄昏独自愁，更著风和雨。",
+      "pinyin": "yi wai duan qiao bian ， ji mo kai wu zhu 。 yi shi huang hun du zi chou ， geng zhu feng he yu 。"
+    },
+    {
+      "id": 68,
+      "title": "菩萨蛮·书江西造口壁",
+      "author": "辛弃疾",
+      "dynasty": "宋",
+      "charCount": 46,
+      "text": "郁孤台下清江水，中间多少行人泪。西北望长安，可怜无数山。",
+      "pinyin": "yu gu tai xia qing jiang shui ， zhong jian duo shao xing ren lei 。 xi bei wang chang an ， ke lian wu shu shan 。"
+    },
+    {
+      "id": 69,
+      "title": "青玉案·元夕",
+      "author": "辛弃疾",
+      "dynasty": "宋",
+      "charCount": 67,
+      "text": "东风夜放花千树，更吹落、星如雨。宝马雕车香满路。",
+      "pinyin": "dong feng ye fang hua qian shu ， geng chui luo 、 xing ru yu 。 bao ma diao che xiang man lu 。"
+    },
+    {
+      "id": 70,
+      "title": "水调歌头",
+      "author": "苏轼",
+      "dynasty": "宋",
+      "charCount": 95,
+      "text": "明月几时有？把酒问青天。不知天上宫阙，今夕是何年。",
+      "pinyin": "ming yue ji shi you ？ ba jiu wen qing tian 。 bu zhi tian shang gong que ， jin xi shi he nian 。"
+    },
+    {
+      "id": 71,
+      "title": "念奴娇·赤壁怀古",
+      "author": "苏轼",
+      "dynasty": "宋",
+      "charCount": 100,
+      "text": "大江东去，浪淘尽，千古风流人物。故垒西边，人道是，三国周郎赤壁。",
+      "pinyin": "da jiang dong qu ， lang tao jin ， qian gu feng liu ren wu 。 gu lei xi bian ， ren dao shi ， san guo zhou lang chi bi 。"
+    },
+    {
+      "id": 72,
+      "title": "江城子·密州出猎",
+      "author": "苏轼",
+      "dynasty": "宋",
+      "charCount": 70,
+      "text": "老夫聊发少年狂，左牵黄，右擎苍，锦帽貂裘，千骑卷平冈。",
+      "pinyin": "lao fu liao fa shao nian kuang ， zuo qian huang ， you qing cang ， jin mao diao qiu ， qian qi juan ping gang 。"
+    },
+    {
+      "id": 73,
+      "title": "满江红",
+      "author": "岳飞",
+      "dynasty": "宋",
+      "charCount": 93,
+      "text": "怒发冲冠，凭栏处、潇潇雨歇。抬望眼，仰天长啸，壮怀激烈。",
+      "pinyin": "nu fa chong guan ， ping lan chu 、 xiao xiao yu xie 。 tai wang yan ， yang tian chang xiao ， zhuang huai ji lie 。"
+    },
+    {
+      "id": 74,
+      "title": "虞美人",
+      "author": "李煜",
+      "dynasty": "南唐",
+      "charCount": 57,
+      "text": "春花秋月何时了？往事知多少。小楼昨夜又东风，故国不堪回首月明中。",
+      "pinyin": "chun hua qiu yue he shi le ？ wang shi zhi duo shao 。 xiao lou zuo ye you dong feng ， gu guo bu kan hui shou yue ming zhong 。"
+    },
+    {
+      "id": 75,
+      "title": "相见欢",
+      "author": "李煜",
+      "dynasty": "南唐",
+      "charCount": 36,
+      "text": "无言独上西楼，月如钩。寂寞梧桐深院锁清秋。",
+      "pinyin": "wu yan du shang xi lou ， yue ru gou 。 ji mo wu tong shen yuan suo qing qiu 。"
+    }
+  ]
+}
